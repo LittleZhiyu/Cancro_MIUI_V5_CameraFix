@@ -21,9 +21,6 @@
 
 ## 发布包（GitHub Releases）
 
-> **Important**  
-> 两个 ZIP 都包含从官方 ROM 提取或改编的二进制组件，体积也较大。请把它们作为 **GitHub Releases 附件**发布，不要提交到 Git 仓库；仓库的 `.gitignore` 已忽略 `*.zip` 和 `*.img`。
-
 | 方案 | 文件名 | 大小 | SHA-256 |
 |---|---|---|---|
 | 方案一（推荐） | `MIUI_V5_KXDCNBH34.0_CameraFix_Fastboot_Patch.zip` | 24,224,256 字节（约 23.1 MB） | `a336abd6dc050680839b59e43a6badcbdf1c33f9c552c7b957964c46e5239def` |
